@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1284" height="2778" viewBox="0 0 1284 2778" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#d4ff3f" stop-opacity="0.10"/>
+      <stop offset="70%" stop-color="#d4ff3f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1284" height="2778" fill="#0e0e0c"/>
+  <rect width="1284" height="2778" fill="url(#glow)"/>
+
+  <!-- Mark -->
+  <text x="642" y="1500" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic" font-weight="400"
+        font-size="780" fill="#d4ff3f"
+        letter-spacing="-26">1.</text>
+
+  <!-- Wordmark -->
+  <line x1="582" y1="1660" x2="642" y2="1660" stroke="#d4ff3f" stroke-width="3"/>
+  <text x="642" y="1696" text-anchor="middle"
+        font-family="ui-monospace, 'SF Mono', 'Menlo', monospace"
+        font-size="36" letter-spacing="14" fill="#a8a49a" font-weight="500">
+    ONE PUNCH
+  </text>
+
+  <!-- Tagline at bottom -->
+  <text x="642" y="2520" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic" font-size="44" fill="#6b6862">
+    100 · 100 · 100
+  </text>
+  <text x="642" y="2580" text-anchor="middle"
+        font-family="ui-monospace, 'SF Mono', 'Menlo', monospace"
+        font-size="20" letter-spacing="6" fill="#6b6862">
+    EVERY SINGLE DAY
+  </text>
+</svg>

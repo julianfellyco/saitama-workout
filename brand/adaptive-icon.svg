@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Android adaptive icon foreground only (background defined in app.json).
+       Safe zone is the inner 66% — keep important content within 168..856. -->
+  <text x="510" y="660" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic" font-weight="400"
+        font-size="620" fill="#d4ff3f"
+        letter-spacing="-24">1.</text>
+</svg>
